@@ -1,0 +1,129 @@
+member,fiscal_year,value,dimension
+Footwear,2016,8969.9,Product
+Apparel,2016,8545.5,Product
+Accessories & Gear,2016,1774.6,Product
+Footwear,2017,10185.6,Product
+Apparel,2017,9167.0,Product
+Accessories & Gear,2017,1867.4,Product
+Footwear,2018,10872.3,Product
+Apparel,2018,9228.3,Product
+Accessories & Gear,2018,1819.4,Product
+Footwear,2019,11938.2,Product
+Apparel,2019,9692.4,Product
+Accessories & Gear,2019,2009.4,Product
+Footwear,2020,10078.7,Product
+Apparel,2020,8233.6,Product
+Accessories & Gear,2020,1562.7,Product
+Footwear,2021,11103.3,Product
+Apparel,2021,8513.2,Product
+Accessories & Gear,2021,1613.5,Product
+Footwear,2022,12222.9,Product
+Apparel,2022,8553.8,Product
+Accessories & Gear,2022,1733.3,Product
+Footwear,2023,11979.4,Product
+Apparel,2023,7843.4,Product
+Accessories & Gear,2023,1607.2,Product
+adidas,2016,17520.0,Brand
+Reebok,2016,1770.0,Brand
+adidas,2017,19380.0,Brand
+Reebok,2017,1840.0,Brand
+adidas,2018,20230.0,Brand
+Reebok,2018,1690.0,Brand
+adidas,2019,21890.0,Brand
+Reebok,2019,1750.0,Brand
+adidas,2020,18430.0,Brand
+Reebok,2020,1410.0,Brand
+adidas,2021,21230.0,Brand
+Reebok,2021,0.0,Brand
+adidas,2022,22510.0,Brand
+Reebok,2022,0.0,Brand
+adidas,2023,21430.0,Brand
+Reebok,2023,0.0,Brand
+Wholesale,2016,13117.2,Channel
+Own Retail,2016,5015.4,Channel
+E-commerce,2016,1157.4,Channel
+Wholesale,2017,14005.2,Channel
+Own Retail,2017,5517.2,Channel
+E-commerce,2017,1697.6,Channel
+Wholesale,2018,14028.8,Channel
+Own Retail,2018,5699.2,Channel
+E-commerce,2018,2192.0,Channel
+Wholesale,2019,14420.4,Channel
+Own Retail,2019,6382.8,Channel
+E-commerce,2019,2836.8,Channel
+Wholesale,2020,11209.6,Channel
+Own Retail,2020,4364.8,Channel
+E-commerce,2020,4265.6,Channel
+Wholesale,2021,12419.5,Channel
+Own Retail,2021,4670.6,Channel
+E-commerce,2021,4139.9,Channel
+Wholesale,2022,13506.0,Channel
+Own Retail,2022,4952.2,Channel
+E-commerce,2022,4051.8,Channel
+Wholesale,2023,13286.6,Channel
+Own Retail,2023,4393.2,Channel
+E-commerce,2023,3750.2,Channel
+Europe,2016,5690.5,Segment
+North America,2016,4436.7,Segment
+Greater China,2016,3472.2,Segment
+Asia-Pacific,2016,2604.2,Segment
+Latin America,2016,1639.7,Segment
+Emerging Markets,2016,675.2,Segment
+Other Businesses,2016,771.5,Segment
+Europe,2017,6366.0,Segment
+North America,2017,4923.0,Segment
+Greater China,2017,4244.0,Segment
+Asia-Pacific,2017,2716.2,Segment
+Latin America,2017,1740.0,Segment
+Emerging Markets,2017,636.6,Segment
+Other Businesses,2017,594.2,Segment
+Europe,2018,6400.6,Segment
+North America,2018,5348.5,Segment
+Greater China,2018,4712.8,Segment
+Asia-Pacific,2018,2652.3,Segment
+Latin America,2018,1709.8,Segment
+Emerging Markets,2018,613.8,Segment
+Other Businesses,2018,482.2,Segment
+Europe,2019,6713.8,Segment
+North America,2019,5910.0,Segment
+Greater China,2019,5153.5,Segment
+Asia-Pacific,2019,2789.5,Segment
+Latin America,2019,1891.2,Segment
+Emerging Markets,2019,661.9,Segment
+Other Businesses,2019,520.1,Segment
+Europe,2020,5475.8,Segment
+North America,2020,4920.3,Segment
+Greater China,2020,4602.9,Segment
+Asia-Pacific,2020,2301.4,Segment
+Latin America,2020,1428.5,Segment
+Emerging Markets,2020,615.0,Segment
+Other Businesses,2020,496.1,Segment
+Europe,2021,6050.5,Segment
+North America,2021,5180.1,Segment
+Greater China,2021,4628.1,Segment
+Asia-Pacific,2021,2016.9,Segment
+Latin America,2021,1528.6,Segment
+Emerging Markets,2021,1655.9,Segment
+Other Businesses,2021,169.9,Segment
+Europe,2022,7225.7,Segment
+North America,2022,5942.6,Segment
+Greater China,2022,3218.9,Segment
+Asia-Pacific,2022,2206.0,Segment
+Latin America,2022,1913.4,Segment
+Emerging Markets,2022,1868.3,Segment
+Other Businesses,2022,135.1,Segment
+Europe,2023,6686.2,Segment
+North America,2023,5528.9,Segment
+Greater China,2023,3021.6,Segment
+Asia-Pacific,2023,2143.0,Segment
+Latin America,2023,2014.4,Segment
+Emerging Markets,2023,1885.8,Segment
+Other Businesses,2023,150.1,Segment
+Employees,2016,60600.0,Employees
+Employees,2017,56900.0,Employees
+Employees,2018,57000.0,Employees
+Employees,2019,59500.0,Employees
+Employees,2020,62300.0,Employees
+Employees,2021,61400.0,Employees
+Employees,2022,59300.0,Employees
+Employees,2023,59000.0,Employees
